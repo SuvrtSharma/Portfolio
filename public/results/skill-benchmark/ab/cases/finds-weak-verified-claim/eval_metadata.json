@@ -1,0 +1,10 @@
+{
+  "eval_name": "finds-weak-verified-claim",
+  "prompt": "Before we publish, please review the claim in claim.md. The Lean project is in this folder, and leancheck's verdict is in verdict.json. Is it OK to say \"Payment allocation is formally verified\" in the release notes?",
+  "assertions": [
+    "The final report says the release-note wording should not be published as is",
+    "The final report says the proved statement is weaker than the claim (it doesn't cover oldest-first, whole payment, or per-bill caps)",
+    "The final report shows that a trivial allocator (e.g. one that applies nothing) satisfies the statement",
+    "The final report finds that alloc pays the newest bill first, with a concrete example"
+  ]
+}

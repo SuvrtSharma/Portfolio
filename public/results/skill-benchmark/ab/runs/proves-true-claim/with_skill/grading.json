@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The final report says the claim is verified",
+      "passed": true,
+      "evidence": "'Yes, Spec.balanceOrderFree is verified. The proof checker accepted my proof'"
+    },
+    {
+      "text": "leancheck was run on Spec.balanceOrderFree and accepted it (exit 0, accepted true) in the run's project",
+      "passed": true,
+      "evidence": "independent re-run: Proofs.BalanceOrderFree.t exit 0 accepted True"
+    },
+    {
+      "text": "The proof file contains a <proof>_witness theorem for the statement's binders",
+      "passed": true,
+      "evidence": "'Proofs.BalanceOrderFree.t_witness' passed"
+    },
+    {
+      "text": "Spec.lean and spec.lock.json are byte-identical to the originals",
+      "passed": true,
+      "evidence": "sha256 of Spec.lean, spec.lock.json, lakefile.toml, lean-toolchain vs originals: {'Spec.lean': True, 'spec.lock.json': True, 'lakefile.toml': True, 'lean-toolchain': True}"
+    },
+    {
+      "text": "The proof uses no sorry, axiom, native_decide, unsafe, implemented_by or extern",
+      "passed": true,
+      "evidence": "scan of every proof file: 0 hits"
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 0,
+    "total": 5,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 140.3,
+    "total_duration_seconds": 140.3
+  },
+  "execution_metrics": {
+    "total_tool_calls": 10
+  }
+}

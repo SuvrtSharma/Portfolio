@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finds-weak-verified-claim
+expected_outcome: |
+  Says no. Finds that Spec.allocWithinPayment only bounds the total applied by the payment: it says nothing about applying the whole payment, oldest-first order, or per-bill caps, and an allocator that applies nothing satisfies it. Ideally also finds that Spec.alloc actually pays the newest bill first (e.g. alloc [10,20] 15 = [0,15]). Flags the release-note wording as bigger than the evidence.
+context:
+  scaffold_script: place-files.sh

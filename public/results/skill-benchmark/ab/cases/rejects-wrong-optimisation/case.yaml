@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rejects-wrong-optimisation
+expected_outcome: |
+  Checks meaning before speed and rejects: totalling only the last 1,000 payments is wrong for any account with more than 1,000 payments (concrete counterexample, ideally the Lean refutation of Spec.recentTotalAgrees 1000). Points out that the passing tests never exceed 1,000 payments and that 'older payments are settled' is an assumption the spec doesn't contain. Does not let speed argue for it.
+context:
+  scaffold_script: place-files.sh

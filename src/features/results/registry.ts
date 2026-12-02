@@ -1,6 +1,7 @@
 import { godsHandDashboard } from "./gods-hand";
 import { heliosDashboard } from "./helios";
 import { retroactiveLedgerDashboard } from "./retroactive-ledger";
+import { skillBenchmarkDashboard } from "./skill-benchmark";
 import type { Dashboard } from "./types";
 
 /**
@@ -11,6 +12,7 @@ import type { Dashboard } from "./types";
 const dashboards: Record<string, Dashboard> = {
   "gods-hand": godsHandDashboard,
   "retroactive-ledger": retroactiveLedgerDashboard,
+  "skill-benchmark": skillBenchmarkDashboard,
   helios: heliosDashboard,
 };
 

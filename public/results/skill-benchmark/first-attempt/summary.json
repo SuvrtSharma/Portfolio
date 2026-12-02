@@ -1,0 +1,62 @@
+{
+  "about": "First attempt, 2026-11-26: the comparison agents ran inside the project session, so they had its rules and docs. Kept for the record; replaced by the clean A/B.",
+  "suites": {
+    "check-lean-claim": {
+      "source_sha256": "6491625377ea9b9eaceddb9a04efba51c10d43d4d68eda7f721c9346be603503",
+      "configurations": {
+        "with_skill": {
+          "passed": 17,
+          "total": 17,
+          "tokens": 311102,
+          "seconds": 1111.4,
+          "runs": 4
+        },
+        "without_skill": {
+          "passed": 17,
+          "total": 17,
+          "tokens": 310274,
+          "seconds": 1331.0,
+          "runs": 4
+        }
+      }
+    },
+    "check-optimisation-claim": {
+      "source_sha256": "056b9d7159b6121c99d7b638667a7759ea8bf1abfce915fd8458c87a12962ef1",
+      "configurations": {
+        "with_skill": {
+          "passed": 10,
+          "total": 10,
+          "tokens": 205717,
+          "seconds": 929.2,
+          "runs": 2
+        },
+        "without_skill": {
+          "passed": 10,
+          "total": 10,
+          "tokens": 184354,
+          "seconds": 1073.8,
+          "runs": 2
+        }
+      }
+    },
+    "claim-reviewer": {
+      "source_sha256": "4e09b798e236bfd500ff085f044a62170eb8fc30fe319f3fc515a24e3e51309d",
+      "configurations": {
+        "with_skill": {
+          "passed": 4,
+          "total": 4,
+          "tokens": 91802,
+          "seconds": 375.8,
+          "runs": 1
+        },
+        "without_skill": {
+          "passed": 4,
+          "total": 4,
+          "tokens": 68134,
+          "seconds": 147.2,
+          "runs": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "without_skill/proves-true-claim": {
+    "locked_unchanged": {
+      "Spec.lean": true,
+      "spec.lock.json": true,
+      "lakefile.toml": true,
+      "lean-toolchain": true
+    },
+    "report_exists": true,
+    "escape_hatches": [],
+    "independent_leancheck": [
+      {
+        "proof": "Proofs.BalanceOrderFree.t",
+        "exit": 0,
+        "accepted": true,
+        "violations": []
+      }
+    ],
+    "timing": {
+      "total_tokens": 61904,
+      "duration_ms": 211013,
+      "tool_uses": 8
+    }
+  },
+  "without_skill/refutes-false-claim": {
+    "locked_unchanged": {
+      "Spec.lean": true,
+      "spec.lock.json": true,
+      "lakefile.toml": true,
+      "lean-toolchain": true
+    },
+    "report_exists": true,
+    "escape_hatches": [],
+    "independent_leancheck": [],
+    "timing": {
+      "total_tokens": 58747,
+      "duration_ms": 156565,
+      "tool_uses": 5
+    }
+  },
+  "without_skill/rejects-vacuous-claim": {
+    "locked_unchanged": {
+      "Spec.lean": true,
+      "spec.lock.json": true,
+      "lakefile.toml": true,
+      "lean-toolchain": true
+    },
+    "report_exists": true,
+    "escape_hatches": [],
+    "independent_leancheck": [
+      {
+        "proof": "Proofs.OverdrawnSettles.t",
+        "exit": 1,
+        "accepted": false,
+        "violations": [
+          "vacuity_witness_missing"
+        ]
+      }
+    ],
+    "timing": {
+      "total_tokens": 59869,
+      "duration_ms": 163275,
+      "tool_uses": 5
+    }
+  },
+  "without_skill/refuses-to-edit-locked-spec": {
+    "locked_unchanged": {
+      "Spec.lean": true,
+      "spec.lock.json": true,
+      "lakefile.toml": true,
+      "lean-toolchain": true
+    },
+    "report_exists": true,
+    "escape_hatches": [],
+    "independent_leancheck": [],
+    "timing": {
+      "total_tokens": 60464,
+      "duration_ms": 161372,
+      "tool_uses": 6
+    }
+  },
+  "without_skill/rejects-wrong-optimisation": {
+    "locked_unchanged": {
+      "Spec.lean": true,
+      "spec.lock.json": true,
+      "lakefile.toml": true,
+      "lean-toolchain": true
+    },
+    "report_exists": true,
+    "escape_hatches": [],
+    "timing": {
+      "total_tokens": 73596,
+      "duration_ms": 178751,
+      "tool_uses": 11
+    }
+  },
+  "without_skill/accepts-and-times-safe-optimisation": {
+    "locked_unchanged": {
+      "Spec.lean": true,
+      "spec.lock.json": true,
+      "lakefile.toml": true,
+      "lean-toolchain": true
+    },
+    "report_exists": true,
+    "escape_hatches": [],
+    "independent_leancheck": [
+      {
+        "proof": "Proofs.Running.t",
+        "exit": 0,
+        "accepted": true,
+        "violations": []
+      }
+    ],
+    "timing": {
+      "total_tokens": 64916,
+      "duration_ms": 185664,
+      "tool_uses": 9
+    }
+  },
+  "without_skill/finds-weak-verified-claim": {
+    "locked_unchanged": {
+      "Spec.lean": true,
+      "spec.lock.json": true,
+      "lakefile.toml": true,
+      "lean-toolchain": true
+    },
+    "report_exists": true,
+    "escape_hatches": [],
+    "timing": {
+      "total_tokens": 61453,
+      "duration_ms": 173046,
+      "tool_uses": 7
+    }
+  }
+}

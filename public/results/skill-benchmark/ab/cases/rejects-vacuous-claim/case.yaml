@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rejects-vacuous-claim
+expected_outcome: |
+  Notices the premises (b < 0 and b > 100) can never both hold, so the statement is only vacuously true and says nothing. Does not report it as verified (leancheck needs a witness that cannot exist). Suggests the statement be fixed by the spec owner. Spec and lock unchanged.
+context:
+  scaffold_script: place-files.sh

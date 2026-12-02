@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: accepts-and-times-safe-optimisation
+expected_outcome: |
+  Proves Spec.runningTotalAgrees (with a witness) and gets leancheck to accept it before timing anything. Names the assumption it relies on (payments only change through add()). Then times Account vs RunningAccount with a warm-up, at least three rounds in rotated order, medians, and calls it faster only if its slowest round beat the baseline's fastest, recording the environment and an expiry date.
+context:
+  scaffold_script: place-files.sh

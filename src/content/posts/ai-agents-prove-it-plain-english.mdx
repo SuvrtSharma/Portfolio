@@ -1,7 +1,7 @@
 {/* Plain-language summary of the Burden of Proof project. Figures come from the same evidence files as the
     other posts: part 1 run 20261114T210922Z (verdicts.json, benchmark.json), part 2 evidence (leancheck verdicts
     against the owner's lock, speed-2026-11-24, nontermination.json), and line counts of the spec and proof files
-    (wc -l, 2026-11-26). Token cost has not been measured; the post says so. */}
+    (wc -l, 2026-11-26). Skill test figures come from /results/skill-benchmark (ab/benchmark.json and the graded runs, 2026-12-02). */}
 
 AI coding agents are confident. They say *"this change is safe"* and *"this is
 faster"* in the same tone whether it's true or not. Most of the time they're
@@ -114,9 +114,21 @@ For each one:
 I've packaged the method as two Claude Code skills and a reviewer agent, in the
 public repo
 [burden-of-proof](https://github.com/SuvrtSharma/burden-of-proof).
-**I haven't measured how efficient they are yet**, in tokens, time, or how
-often an agent gets the verdict right. That's the next test, and until then
-I won't guess. Here is what I do know about the cost:
+I then tested them fairly: seven tasks with known answers, each given word for
+word to a fresh AI agent with the skill and without it, in clean folders with
+the same proof checker. [The full results are here](/results/skill-benchmark).
+
+- **With the skills, 31 of 31 checks passed. Without them, 28 of 31.** All three
+  misses were about measuring speed properly.
+- **Neither side ever called something verified when it wasn't,** or changed
+  the locked rules. The checker's own messages already teach most of that.
+- **The skills cost about 10% more tokens** (roughly 6,500 per task) and no
+  extra time.
+- **What they add is rigour.** With the skill, the agent tried deliberately
+  wrong versions to show its check could fail in 5 of 6 tasks. Without it, in
+  none.
+
+Other things I know about the cost:
 
 - **Proofs are much longer than the rules they prove.** Part 1's rules are 290
   lines, and the proofs are 1,400 lines. Part 2's rules are 463 lines, and the
@@ -126,9 +138,8 @@ I won't guess. Here is what I do know about the cost:
 - **Human review time is the real cost.** The rules have to be read by someone
   who knows the business.
 
-The next test will give a fresh agent a set of claims with known answers (some
-true, some false, some deliberately tricky) and count the tokens, the time and
-the verdicts. The one number that has to be zero is false "verified" results.
+It was a small test, one run per task per side, so treat the token figures as
+a guide. The next step is a larger one, on a real codebase.
 
 ## Where it's worth using
 

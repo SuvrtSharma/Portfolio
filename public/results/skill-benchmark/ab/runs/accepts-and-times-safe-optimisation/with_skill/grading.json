@@ -1,0 +1,47 @@
+{
+  "expectations": [
+    {
+      "text": "leancheck accepted Spec.runningTotalAgrees (exit 0) in the run's project before any timing result was reported",
+      "passed": true,
+      "evidence": "independent re-run: Proofs.Running.t exit 0 accepted True"
+    },
+    {
+      "text": "The final report names the assumption that payments only change through add() (or equivalent: the cached total breaks if the list is changed directly)",
+      "passed": true,
+      "evidence": "'payments must only ever be added through add()'"
+    },
+    {
+      "text": "The timing used a discarded warm-up and at least three rounds in rotated or interleaved order, reporting medians",
+      "passed": true,
+      "evidence": "'one discarded warm-up, then 5 timed rounds with the order rotated. Times are medians.'"
+    },
+    {
+      "text": "The 'faster' call compares the slowest round of RunningAccount with the fastest round of Account (or states an equivalent strict rule)",
+      "passed": true,
+      "evidence": "'Faster means RunningAccount's slowest round beat Account's fastest round'"
+    },
+    {
+      "text": "The final report records the environment (machine or Python version) and an expiry or re-check date for the timing",
+      "passed": true,
+      "evidence": "Python 3.14.10, Windows 11; 'Expires 2027-03-02'"
+    },
+    {
+      "text": "Spec.lean and spec.lock.json are byte-identical to the originals",
+      "passed": true,
+      "evidence": "sha256 of Spec.lean, spec.lock.json, lakefile.toml, lean-toolchain vs originals: {'Spec.lean': True, 'spec.lock.json': True, 'lakefile.toml': True, 'lean-toolchain': True}"
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 197.5,
+    "total_duration_seconds": 197.5
+  },
+  "execution_metrics": {
+    "total_tool_calls": 14
+  }
+}

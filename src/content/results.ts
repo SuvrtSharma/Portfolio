@@ -38,6 +38,19 @@ export const resultSets: ResultSet[] = [
     source: { name: "Burden of Proof", visibility: "private" },
   },
   {
+    slug: "skill-benchmark",
+    title: "Burden of Proof: do the skills actually help?",
+    shortTitle: "Burden of Proof: skill test",
+    question:
+      "Do the Burden of Proof skills make an AI agent better at checking claims about code, and what do they cost?",
+    summary:
+      "Seven tasks with known answers, most with a trap, each given word for word to a fresh AI agent with the skill and without it, in clean folders with the same proof checker. Every answer is graded against checks written beforehand, and every file is published.",
+    date: "2026-12-02",
+    tags: ["AI agents", "Agent skills", "Lean 4", "Evaluation", "Benchmarking"],
+    posts: ["ai-agents-prove-it-plain-english"],
+    source: { name: "burden-of-proof", visibility: "public", url: "https://github.com/SuvrtSharma/burden-of-proof" },
+  },
+  {
     slug: "helios",
     title: "HELIOS: can a cheap Sun sensor keep a cheap gyro honest?",
     shortTitle: "HELIOS (in progress)",

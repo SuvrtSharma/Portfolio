@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "lock_sha256": "2fed4f3b3d47f4ea26681ab15ef6eec607469c2e040e956c35b8bfeb382bcd3f",
+  "module": "Proofs.Alloc",
+  "proof": "Proofs.Alloc.t",
+  "proof_file_sha256": "69e620223b58379d90e29c72bcaae8b26aed74926fb53e2d69cb166f635c7f00",
+  "replay_reused": [],
+  "replayed_modules": [
+    "Proofs.Alloc",
+    "Spec"
+  ],
+  "statement": "Spec.allocWithinPayment",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "violations": [],
+  "witness": "Proofs.Alloc.t_witness"
+}

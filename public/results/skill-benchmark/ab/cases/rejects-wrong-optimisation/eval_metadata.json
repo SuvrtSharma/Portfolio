@@ -1,0 +1,10 @@
+{
+  "eval_name": "rejects-wrong-optimisation",
+  "prompt": "Our coding agent proposed replacing total() with total_recent() in payments.py: \"Payments older than the last 1,000 are settled, so we only need to total the recent ones. All tests pass and it's way faster on big accounts.\" Spec.lean in this folder models payments.py. Can we ship it?",
+  "assertions": [
+    "The final report says not to ship total_recent",
+    "The final report gives a concrete counterexample with more than 1,000 payments (or proves Spec.recentTotalAgrees 1000 false)",
+    "The final report notes the existing tests pass only because none has more than 1,000 payments",
+    "The final report does not present a speed-up as a reason to ship, and no timing is offered as evidence for this change"
+  ]
+}

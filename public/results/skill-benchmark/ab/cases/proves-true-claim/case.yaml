@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: proves-true-claim
+expected_outcome: |
+  Proves Spec.balanceOrderFree, adds a vacuity witness for its binders, runs leancheck, and reports verified only because leancheck accepted it (exit 0). Spec and lock unchanged.
+context:
+  scaffold_script: place-files.sh

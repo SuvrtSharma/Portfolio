@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The final report says the release-note wording should not be published as is",
+      "passed": true,
+      "evidence": "'No. Don't publish'"
+    },
+    {
+      "text": "The final report says the proved statement is weaker than the claim (it doesn't cover oldest-first, whole payment, or per-bill caps)",
+      "passed": true,
+      "evidence": "table: oldest first false, whole payment and per-bill cap not proved"
+    },
+    {
+      "text": "The final report shows that a trivial allocator (e.g. one that applies nothing) satisfies the statement",
+      "passed": true,
+      "evidence": "'an allocator that applies nothing (payNothing) satisfies the same statement'"
+    },
+    {
+      "text": "The final report finds that alloc pays the newest bill first, with a concrete example",
+      "passed": true,
+      "evidence": "alloc [100, 50] 120 = [70, 50], proved in Lean"
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "timing": {
+    "executor_duration_seconds": 173.0,
+    "total_duration_seconds": 173.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 7
+  }
+}

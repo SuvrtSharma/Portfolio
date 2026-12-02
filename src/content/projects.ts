@@ -23,6 +23,7 @@ export const projects: Project[] = [
       { label: "Code and skills", href: "https://github.com/SuvrtSharma/burden-of-proof", kind: "repo" },
       { label: "Part 1 results", href: "/results/gods-hand", kind: "case-study" },
       { label: "Part 2 results", href: "/results/retroactive-ledger", kind: "case-study" },
+      { label: "Skill test", href: "/results/skill-benchmark", kind: "case-study" },
     ],
   },
   {
