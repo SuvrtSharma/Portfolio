@@ -22,7 +22,7 @@ export function ProofsView() {
         title="From the published model to the verdicts"
         intro={
           <p>
-            The checker accepts a proof only against the owner&apos;s lock: SHA-256 fingerprints of the model. These
+            The checker accepts a proof only against my lock of the model: SHA-256 fingerprints of the model. These
             links were checked when this site was built, from the files hosted here.
           </p>
         }
@@ -31,7 +31,7 @@ export function ProofsView() {
           <ul className="space-y-2 text-sm">
             <Check ok={chain.specMatchesLock}>
               The published model, <code className="font-mono">Spec/Retro.lean</code>, has the fingerprint the
-              owner&apos;s lock records for it (<code className="font-mono">{chain.specInLock.slice(0, 16)}…</code>).
+              lock records for it (<code className="font-mono">{chain.specInLock.slice(0, 16)}…</code>).
             </Check>
             <Check ok={chain.lockMatchesVerdicts}>
               Every verdict names the published lock file&apos;s fingerprint (
@@ -60,7 +60,7 @@ export function ProofsView() {
         }
       >
         <Card source={<Source from="verdict_rebuildFromInsertExact" field="statement, proof, accepted, axioms, witness, toolchain (one file per proof)" />} bodyClassName="p-0 sm:p-0">
-          <DataTable caption="Checker verdicts against the owner's lock" className="rounded-none border-0">
+          <DataTable caption="Checker verdicts against my lock of the model" className="rounded-none border-0">
             <thead>
               <tr>
                 <Th>Claim</Th>

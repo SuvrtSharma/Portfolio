@@ -21,7 +21,7 @@ const STEPS = [
   },
   {
     title: "A model in Lean",
-    body: "The paper's fork-and-sync, and a full rebuild in business order as the oracle. The owner reviews the model and locks it.",
+    body: "The paper's fork-and-sync, and a full rebuild in business order as the oracle. I review the model and lock it.",
   },
   {
     title: "Proofs, checked",
@@ -48,7 +48,7 @@ const GLOSSARY = [
   ["Business order", "Events ordered by the date they take effect, not by when they arrived. The correct ledger is the one on-time processing would give."],
   ["Full rebuild", "Re-apply every live event in business order from an empty ledger. Correct by construction, and costly: the paper's reason for fork-and-sync."],
   ["Fork-and-sync", "The paper's alternative: fork the ledger at the late event's date, replay what follows, and post adjustments for any difference."],
-  ["Spec lock", "SHA-256 fingerprints of the Lean model. Change one character and every proof is rejected until the owner reviews it again."],
+  ["Spec lock", "SHA-256 fingerprints of the Lean model. Change one character and every proof is rejected until I review it again."],
   ["Counterexample", "One concrete case where a claim fails. One that terminates is enough to disprove an “always”."],
   ["Vacuity witness", "A proof that a claim's assumptions can be met, so the claim isn't true merely because nothing satisfies them."],
   ["Bites", "A test bites if it fails when the thing it protects is broken. Here, plausible wrong optimisations must fail."],
@@ -147,7 +147,7 @@ export function OverviewView({ figures }: { figures: HeadlineFigure[] }) {
         title={`The ${counts.total} checked proofs`}
         intro={
           <p>
-            Every proof below was accepted by the project&apos;s checker against the owner&apos;s lock of the model.
+            Every proof below was accepted by the checker against my lock of the model.
             The refutations are proofs too: each proves that fork-and-sync, as modelled, does not always end where a
             full rebuild does.
           </p>

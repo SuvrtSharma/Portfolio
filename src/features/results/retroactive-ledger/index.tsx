@@ -17,7 +17,7 @@ function headline(): HeadlineFigure[] {
     {
       label: "Proofs accepted",
       value: `${p.accepted} of ${p.total}`,
-      detail: "Against the owner's lock, by a checker with two independent kernels.",
+      detail: "Against my lock of the model, by a checker with two independent kernels.",
       tone: p.accepted === p.total ? "positive" : "negative",
     },
     {
@@ -54,7 +54,7 @@ export const retroactiveLedgerDashboard: Dashboard = {
     { id: "optimisation", label: "A safe optimisation", description: "Rebuilding from the earliest affected point, proved exact and tested against wrong versions." },
     { id: "speed", label: "Speed", description: "The optimisation timed against fork-and-sync and a full rebuild, in the project's own code." },
     { id: "termination", label: "Does it finish?", description: "Four activities on which fork-and-sync doesn't finish, in the model and in both implementations." },
-    { id: "proofs", label: "Proofs", description: "Every checker verdict against the owner's lock, and each claim's exact Lean statement." },
+    { id: "proofs", label: "Proofs", description: "Every checker verdict against my lock of the model, and each claim's exact Lean statement." },
     { id: "provenance", label: "Provenance", description: "The commit and the SHA-256 of every evidence file, checked at build time." },
   ],
   run() {

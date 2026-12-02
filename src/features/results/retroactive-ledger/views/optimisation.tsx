@@ -61,7 +61,7 @@ export function OptimisationView() {
             key={p.name}
             label={p.name === "rebuildFromInsertExact" ? "Arrival: proved" : "Reversal: proved"}
             value={p.verdict.accepted ? "Exact" : "Not accepted"}
-            detail="Accepted by the checker against the owner's lock."
+            detail="Accepted by the checker against my lock of the model."
             tone={p.verdict.accepted ? "positive" : "negative"}
           />
         ))}

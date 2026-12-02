@@ -18,7 +18,7 @@ const PUBLISHED = "evidence/part2/published-2026-11-24";
 /** Public URL of a hosted evidence file. */
 export const rawUrl = (file: string) => `/results/retroactive-ledger/${file}`;
 
-/** The proofs checked against the owner's lock, in the order they are shown. */
+/** The proofs checked against my lock of the model, in the order they are shown. */
 export const PROOFS = [
   "rebuildFromInsertExact",
   "rebuildFromRemoveExact",
